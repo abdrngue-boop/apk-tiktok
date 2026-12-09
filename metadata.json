@@ -1,0 +1,6 @@
+{
+  "name": "FollowPerk",
+  "description": "Floating overlay widget with on-device OCR to verify TikTok profile follows, earn reward points, and redeem prizes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

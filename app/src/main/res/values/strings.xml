@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">FollowPerk</string>
+    <string name="nav_missions">Missions</string>
+    <string name="nav_scanner">OCR Lab</string>
+    <string name="nav_prizes">Prizes</string>
+    <string name="nav_vault">Vault</string>
+
+    <string name="overlay_channel_name">FollowPerk Overlay Scanner</string>
+    <string name="overlay_channel_desc">Keeps the floating widget and on-device ML Kit OCR scanner active over other apps.</string>
+    <string name="overlay_notif_title">FollowPerk Overlay Active</string>
+    <string name="overlay_notif_text_ocr">Scanning TikTok profiles with on-device ML Kit OCR</string>
+    <string name="overlay_notif_text_idle">Floating widget active. Tap widget to start OCR scanning.</string>
+    <string name="overlay_notif_stop">Stop Overlay</string>
+
+    <string name="perm_overlay_title">Display Over Other Apps</string>
+    <string name="perm_overlay_desc">Required to show the draggable FollowPerk floating widget on top of TikTok.</string>
+    <string name="perm_capture_title">Screen OCR Access</string>
+    <string name="perm_capture_desc">Allows ML Kit OCR to read the Follow/Following button state on screen.</string>
+    <string name="perm_granted">Granted</string>
+    <string name="perm_enable">Enable</string>
+
+    <string name="btn_launch_overlay">Launch Floating Overlay</string>
+    <string name="btn_stop_overlay">Stop Floating Overlay</string>
+    <string name="btn_enable_ocr">Start Live OCR</string>
+    <string name="btn_add_profile">Add Profile</string>
+    <string name="btn_open_tiktok">Open TikTok</string>
+    <string name="btn_verify_screenshot">Verify Photo</string>
+    <string name="btn_scan_screenshot">Scan Screenshot with ML Kit</string>
+    <string name="btn_redeem">Redeem</string>
+    <string name="btn_copy_code">Copy Code</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_confirm_redeem">Confirm Redemption</string>
+
+    <string name="cd_hero_banner">FollowPerk floating OCR scanner and reward tokens artwork</string>
+    <string name="cd_prize_image">Reward prize preview image</string>
+    <string name="cd_overlay_status">Floating overlay status icon</string>
+    <string name="cd_verified_badge">Follow verified checkmark</string>
+</resources>
